@@ -53,6 +53,7 @@ Algumas ideias que exploro por aqui, relacionadas aos meus interesses em desenvo
 | :--- | :--- | :--- |
 | **[MotorSync](https://github.com/Jhenrique00/MotorSync)** | Aplicativo acadêmico em React Native, Expo e JavaScript para anúncios e gestão de veículos, clientes, propostas e vendas, com integração Supabase/PostgreSQL. | Código publicado, com testes locais documentados. Validação em Android e integrações reais pendentes; feed social demonstrativo e financeiro ainda não operacional. |
 | **[CRUD Universal](https://github.com/Jhenrique00/universal-crud)** | Base full-stack modular em React, TypeScript, Node.js, Express e PostgreSQL para criar e administrar entidades com validação dinâmica, busca, permissões JWT, migrações versionadas e documentação OpenAPI. | Código publicado, com lint, build e 6 testes do back-end passando, além de Docker e GitHub Actions. Integração direta do front-end com a API Express e testes com PostgreSQL em CI ainda pendentes. |
+| **[Tecsync Engine](https://github.com/Jhenrique00/tecsync-engine)** | Plataforma full-stack em React, TypeScript, Node.js, Express e PostgreSQL para automação de fluxos, webhooks para CRM integrado e análise de repositórios do GitHub. | Código publicado, com motor de fluxos (gatilhos manual, schedule e webhook), CRM integrado, GitHub Analytics e segurança (Zod, Helmet, rate limit e criptografia AES-256-GCM). |
 
 ---
 
