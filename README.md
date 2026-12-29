@@ -1,16 +1,17 @@
 <h1 align="center">João Henrique</h1>
 
-<p align="center"><strong>Desenvolvimento full-stack · Aplicações web · Aplicativos mobile</strong></p>
+<p align="center"><strong>Desenvolvimento full-stack (Front &amp; Back-end) · APIs e Bancos de dados · Análise de dados</strong></p>
 
 <p align="center">
   <img alt="Full-stack" src="https://img.shields.io/badge/FULL--STACK-F85149?style=for-the-badge&labelColor=0D1117" />
-  <img alt="Web" src="https://img.shields.io/badge/APLICA%C3%87%C3%95ES_WEB-21262D?style=for-the-badge" />
-  <img alt="Aplicativos mobile" src="https://img.shields.io/badge/APLICATIVOS_MOBILE-21262D?style=for-the-badge" />
+  <img alt="Front e Back-end" src="https://img.shields.io/badge/FRONT_%26_BACK--END-21262D?style=for-the-badge" />
+  <img alt="APIs e Banco de Dados" src="https://img.shields.io/badge/APIS_%26_BANCO_DE_DADOS-21262D?style=for-the-badge" />
+  <img alt="Análise de Dados" src="https://img.shields.io/badge/AN%C3%81LISE_DE_DADOS-21262D?style=for-the-badge" />
 </p>
 
 ---
 
-Sou João Henrique. Estudo desenvolvimento full-stack, com interesse em aplicações web, aplicativos mobile, automação e na conexão entre interfaces, APIs e bancos de dados. Minha base de estudos inclui **TypeScript, JavaScript, React, Node.js e PostgreSQL**.
+Sou João Henrique. Estudo desenvolvimento full-stack (front-end e back-end), com foco atual em **análise de dados**, **APIs** e **bancos de dados relacionais**. Minha base reúne **TypeScript, JavaScript, React, Node.js, PostgreSQL/SQL e Python**, além de experiências com aplicações web, mobile e automação.
 
 Uso este espaço para compartilhar projetos e explorar ideias que representam minha área. Cada repositório tem seu próprio estágio de desenvolvimento.
 
@@ -35,13 +36,14 @@ Tecnologias que estudo e exploro nos meus projetos.
   <img alt="Node.js" title="Node.js" width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" />&nbsp;&nbsp;
   <img alt="PostgreSQL" title="PostgreSQL" width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />&nbsp;&nbsp;
   <img alt="Python" title="Python" width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />&nbsp;&nbsp;
+  <img alt="Docker" title="Docker" width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" />&nbsp;&nbsp;
   <img alt="Git" title="Git" width="36" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />&nbsp;&nbsp;
 </p>
 
 **Front-end** · HTML, CSS, JavaScript, TypeScript e React  
-**Mobile** · React Native, Expo e JavaScript  
-**Back-end e dados** · Node.js, Express, APIs HTTP e PostgreSQL  
-**Automação e ferramentas** · Python, Git e GitHub Actions
+**Back-end & APIs** · Node.js, Express, APIs REST e autenticação JWT  
+**Bancos de dados & Análise de dados** · PostgreSQL, SQL e Python  
+**Mobile & ferramentas** · React Native, Expo, Docker, Git e GitHub Actions
 
 ---
 
@@ -59,7 +61,9 @@ Algumas ideias que exploro por aqui, relacionadas aos meus interesses em desenvo
 
 ### 📊 Linguagens nos meus projetos
 
-[Ver a distribuição de linguagens do MotorSync no GitHub](https://github.com/Jhenrique00/MotorSync#languages)
+- [Tecsync Engine (TypeScript, React, Node.js e PostgreSQL)](https://github.com/Jhenrique00/tecsync-engine#languages)
+- [CRUD Universal (TypeScript, Express e PostgreSQL)](https://github.com/Jhenrique00/universal-crud#languages)
+- [MotorSync (JavaScript, React Native e Expo)](https://github.com/Jhenrique00/MotorSync#languages)
 
 ---
 
